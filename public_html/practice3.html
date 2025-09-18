@@ -1,0 +1,45 @@
+<html>
+<head>
+    <title>Password Verification</title>
+    <script>
+        function validatePasswords() {
+            const password1 = document.getElementById('password1').value;
+            const password2 = document.getElementById('password2').value;
+            if (password1.length < 8 ) {
+                alert('Password must be at least 8 characters long.');
+            } else if (password1 !== password2) {
+                alert('Passwords do not match.')
+            } else {
+                alert('Passwords match.');
+            }
+        }
+
+
+
+    </script>
+    <body>
+    	<h2>Password Verification</h2>
+    	<label for="password1">Enter Password:</label>
+    	<br>
+    	<input type="text" id="password1">
+    	<br>
+    	<br>
+    	<label for="password2">Re-Enter Password:</label>
+    	<br>
+    	<input type="text" id="password2">
+    	<br>
+    	<br>
+    	<button onclick="validatePasswords()">Submit</button>
+
+
+
+
+    </body>
+
+
+
+</head>
+
+
+
+</html>
